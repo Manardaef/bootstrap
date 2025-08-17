@@ -1,0 +1,38 @@
+body{
+    font-family: "Playfair Display";
+
+}
+nav ul ,.log-btn{
+    font-family: "Work Sans", sans-serif;
+}
+.sec{
+    
+    background-color: #FFDD81;
+   
+}
+img{
+    width: 438px;
+    height: 552px;
+}
+.text-top,img{
+    margin-top: 90px !important;
+}
+
+.div{
+    margin: auto !important;
+    margin-bottom: 40px !important;
+}
+.font{
+    font-size: 64px;
+}
+.pp{
+    margin-top: 100px !important;
+}
+.mn{
+    background-color: #FFDD81;
+   
+
+}
+.img-footer h1{
+font-size: 55px;
+}
